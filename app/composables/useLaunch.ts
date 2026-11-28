@@ -2,20 +2,18 @@
  * Pre-launch copy, driven by a single flag.
  *
  * Set `NUXT_PUBLIC_COMING_SOON=false` (or flip the default in `nuxt.config.ts`)
- * on launch day and the announcement bar disappears while every badge, button
- * label, and piece of fine print on the home page reverts to the live wording.
+ * on launch day and every badge, button label, and piece of fine print reverts
+ * to the live wording.
  */
 export function useLaunch() {
   const config = useRuntimeConfig().public
   const comingSoon = computed(() => Boolean(config.comingSoon))
-  const launchMonth = computed(() => config.launchMonth as string)
 
   return {
     comingSoon,
-    launchMonth,
 
     badgeText: computed(() =>
-      comingSoon.value ? `Launching ${launchMonth.value}` : 'Fibermade is live',
+      comingSoon.value ? 'Coming soon' : 'Fibermade is live',
     ),
 
     ctaLabel: computed(() =>
