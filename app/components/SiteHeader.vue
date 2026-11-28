@@ -1,7 +1,4 @@
 <script setup lang="ts">
-const { comingSoon, launchMonth } = useLaunch()
-const { open: openWaitlistModal } = useWaitlistModal()
-
 const appUrl = useRuntimeConfig().public.appUrl as string
 const loginUrl = appUrl ? `${appUrl}/login` : null
 const registerUrl = appUrl ? `${appUrl}/register` : null
@@ -26,25 +23,6 @@ const navLinkClass =
 
 <template>
   <div>
-    <!-- Pre-launch announcement bar. Disappears with the comingSoon flag. -->
-    <div v-if="comingSoon" class="w-full bg-stone-900">
-      <div
-        class="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-6 py-2.5 text-center text-sm/6 text-stone-50 lg:px-8"
-      >
-        <span class="font-semibold">Fibermade opens {{ launchMonth }}.</span>
-        <span class="text-stone-300">
-          Get on the launch list and be first to import your catalog.
-        </span>
-        <button
-          type="button"
-          class="font-semibold whitespace-nowrap text-terracotta-soft underline underline-offset-[3px] hover:text-terracotta-tint"
-          @click="openWaitlistModal"
-        >
-          Join the list &rarr;
-        </button>
-      </div>
-    </div>
-
     <header class="relative z-50 bg-stone-200">
       <nav
         class="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-6 lg:px-8"

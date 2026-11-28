@@ -21,17 +21,10 @@ sufficient once the launch-list signup feature is live.
 
 ## Launch day
 
-Pre-launch copy is behind one flag. With it on you get the dark announcement bar
-above the header, a "Launching September 2026" badge, and "Join the launch list"
+Pre-launch copy is behind one flag. With it on you get a "Coming soon" badge on
+the home page and "Join the launch list"
 buttons with waitlist fine print. Turn it off and all of that reverts to the
 live wording — "Start your Fibermade shop" and the 30-day free trial.
-
-The month itself ("September 2026") is `NUXT_PUBLIC_LAUNCH_MONTH`, so it can
-change without editing code:
-
-```bash
-NUXT_PUBLIC_LAUNCH_MONTH="October 2026" npm run generate
-```
 
 ```bash
 NUXT_PUBLIC_COMING_SOON=false npm run generate
@@ -70,7 +63,7 @@ NUXT_PUBLIC_APP_URL=https://app.staging.fibermade.app npm run generate
 
 ## Launch list (MailerLite)
 
-The header announcement bar and every "Join the launch list" CTA open a modal
+Every "Join the launch list" CTA open a modal
 that posts to a server-only `/api/waitlist` route, which adds the signup to a
 MailerLite group as an immediate opt-in (no confirmation email). Two
 server-only env vars configure it — `NUXT_MAILERLITE_API_KEY` and
