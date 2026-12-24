@@ -40,8 +40,8 @@ const principles = [
     body: 'Opinionated defaults and workflows that match how fiber people actually work, rather than feature parity with generic platforms.',
   },
   {
-    title: 'Used by its maker',
-    body: 'Because Fibermade runs a real fiber business every day, it keeps improving around real catalog, inventory, show, and ordering pain.',
+    title: 'Shaped by a real shop',
+    body: 'Bad Frog Yarn Co has colorways to list, stores to supply, and shows to get to. What gets built, and what gets fixed first, comes from that work.',
   },
 ]
 </script>
@@ -95,8 +95,8 @@ const principles = [
       <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <div class="max-w-2xl">
           <SectionHeader title="How we build">
-            Fibermade is not a side bet on a market. It is software used by the person
-            building it, shaped by a fiber business that has to keep working.
+            Fibermade is not a side bet on a market. It is built by someone with a
+            hand-dyed yarn business of their own, and that business has to keep working.
           </SectionHeader>
         </div>
         <dl

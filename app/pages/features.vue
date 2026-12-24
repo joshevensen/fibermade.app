@@ -16,12 +16,17 @@ const storefront = [
   {
     icon: 'file-text',
     title: 'Policies written for you',
-    body: 'Answer structured questions about processing time and returns, and Fibermade composes the policy text from a vetted template so you are not drafting legal language.',
+    body: 'Answer a few questions about processing time and returns, and Fibermade writes the policy from a vetted template so you are not drafting legal language.',
+  },
+  {
+    icon: 'filter',
+    title: 'Easy to find the right skein',
+    body: 'Shoppers can sort your shop, filter yarn by color and technique, and browse by collection. You choose which sections show on your home page, and in what order.',
   },
   {
     icon: 'repeat',
-    title: 'Subscriptions and gift cards',
-    body: 'Recurring yarn boxes with per-cycle contents and a clear path when a card fails, plus gift cards in the denominations you choose.',
+    title: 'Yarn clubs and gift cards',
+    body: 'Run a yarn club with contents you pick for each box, and automatic retries when a card is declined. Sell gift cards in amounts you set, or let the buyer choose.',
   },
 ]
 
@@ -39,7 +44,7 @@ const catalog = [
   {
     icon: 'packages',
     title: 'More than yarn',
-    body: 'Patterns, kits, merch, and gift cards live in the same catalog, and only the things that need stock and shipping carry them.',
+    body: 'Sell PDF patterns, kits, and merch beside your yarn. Patterns are downloads, so they never ask for a stock count or a shipping box.',
   },
 ]
 
@@ -51,13 +56,13 @@ const wholesale = [
   },
   {
     icon: 'shopping-cart',
-    title: 'Draft, submit, track',
-    body: 'Stores add items over days and submit when ready; you receive, fulfill, and update status in one workflow with the order history alongside.',
+    title: 'Draft, send, track',
+    body: 'Stores build an order over days and send it when it is ready. You accept it, fulfill it, and mark it delivered, and the store gets an email at each step.',
   },
   {
-    icon: 'layout-grid',
-    title: 'Committed is not available',
-    body: 'An accepted wholesale order reserves stock immediately, so your shop never sells a skein that is already promised to a store.',
+    icon: 'needle',
+    title: 'Orders that fit your dye pots',
+    body: 'Set how many skeins of a colorway fit in a pan, and stores order in that multiple. Each store sees its own minimum and how close it is to meeting it.',
   },
 ]
 
@@ -65,32 +70,47 @@ const rest = [
   {
     icon: 'layout-grid',
     title: 'Real inventory',
-    body: 'Stock per skein, with what exists kept separate from what is available across retail, wholesale, and the booth.',
+    body: 'One count per skein, shared by your shop, your wholesale orders, and the booth. What is committed to stores shows right beside it.',
+  },
+  {
+    icon: 'list-check',
+    title: 'A dye list that writes itself',
+    body: 'See how many skeins of each colorway to dye on each base to fill the orders you have. Recipes and notes stay with the colorway.',
+  },
+  {
+    icon: 'clock',
+    title: 'Dyed to order',
+    body: 'Mark a base as dyed to order and your shop keeps selling it at zero stock, with your lead time. Those skeins land on your dye list.',
+  },
+  {
+    icon: 'device-mobile',
+    title: 'Sell at the booth',
+    body: 'Ring up sales in the Square Point of Sale app. Fibermade keeps its products, prices, and stock up to date, and brings each sale back as an order.',
   },
   {
     icon: 'calendar-event',
-    title: 'Shows and POS',
-    body: 'Plan what to bring, sell at the booth from the same stock through Square, and reconcile when you get home.',
-  },
-  {
-    icon: 'droplet',
-    title: 'Dyes and production',
-    body: 'Keep dye formulas and notes with the colorways they belong to, and see what still needs to be dyed.',
+    title: 'Shows your customers can find',
+    body: 'Add a show once and it appears on your shop\'s shows page. In the last 30 days before it starts, a "See us at" bar tells every visitor.',
   },
   {
     icon: 'tag',
-    title: 'Discounts',
-    body: 'Codes for your shop and adjustments on wholesale orders, without rebuilding your pricing.',
+    title: 'Discounts for knitters',
+    body: 'Take a little off every skein when someone buys a sweater quantity. Offer free shipping over an amount, or a welcome code. The cart tells shoppers how close they are.',
+  },
+  {
+    icon: 'truck-delivery',
+    title: 'Shipping labels',
+    body: 'Charge flat rates or live USPS rates at checkout, then buy the label from the order. Your customer gets the tracking by email.',
   },
   {
     icon: 'help-circle',
-    title: 'FAQ and contact',
-    body: "Your shop's FAQ, contact form, and wholesale inquiry form, so store requests arrive somewhere you will see them.",
+    title: 'Questions and inquiries',
+    body: 'Your shop has an FAQ, a contact form, and a wholesale inquiry form, and the messages come to your own email.',
   },
   {
     icon: 'dashboard',
-    title: 'Traffic and analytics',
-    body: 'See what people look at and what they buy, without bolting on a tracking suite.',
+    title: 'Traffic you can read',
+    body: 'See how many people visit, where they come from, which pages they look at, and how many visits turn into orders.',
   },
 ]
 </script>
@@ -114,8 +134,8 @@ const rest = [
         <div class="grid grid-cols-1 items-center gap-16 lg:grid-cols-2">
           <div>
             <SectionHeader eyebrow="Your storefront" title="A shop that looks like you">
-              A public shop on your own domain, themed to your logo, colors, and chosen
-              mood. Big photography, one clear call to action, and a single-page guest
+              A public shop on your own domain with your logo, your colors, and your heading
+              font. Big photography, one clear call to action, and a single-page guest
               checkout — the layout decisions are already made, and made for yarn.
             </SectionHeader>
             <dl class="mt-9 flex flex-col gap-7 text-base/[1.75] text-stone-600">
@@ -181,9 +201,8 @@ const rest = [
           <div>
             <SectionHeader eyebrow="Wholesale" title="Terms attached to the order">
               Invite the stores you sell to, publish a wholesale catalog, and let them build
-              an order at their own pace. Every relationship carries its own discounts,
-              minimums, lead times, and payment expectations — so you stop reconstructing
-              them from email.
+              an order at their own pace. Every store has its own discount, minimum, lead
+              time, and payment terms — so you stop digging them out of old emails.
             </SectionHeader>
             <dl class="mt-9 flex flex-col gap-7 text-base/[1.75] text-stone-600">
               <IconFeature
@@ -232,7 +251,7 @@ const rest = [
         <div class="mt-14 flex flex-wrap items-center gap-6">
           <CtaButton :waitlist="comingSoon">{{ ctaLabel }}</CtaButton>
           <span class="text-[15px]/[1.6] text-stone-500">
-            Import from Shopify or Square and be open in an afternoon.
+            Import from Shopify and be open in an afternoon.
           </span>
         </div>
       </div>

@@ -16,29 +16,29 @@ const differentiators = [
   {
     icon: 'package',
     title: 'One inventory, three channels',
-    body: 'Your shop, your wholesale orders, and the booth all draw from the same stock. What exists stays separate from what is available, so nothing gets sold twice.',
+    body: 'Your shop, your wholesale orders, and the booth all draw from the same count. Skeins promised to a store show right beside what is on the shelf, so you know what is spoken for.',
   },
   {
     icon: 'heart-handshake',
     title: 'Wholesale that feels personal',
-    body: 'Each store gets its own terms, minimums, and lead times. Orders arrive in one place with the terms attached, instead of in an email thread you have to reconstruct.',
+    body: 'Each store gets its own discount, minimum, and lead time. Orders arrive in one place with the terms attached, instead of in an email thread you have to reconstruct.',
   },
   {
-    icon: 'calendar-event',
-    title: 'Shows are first-class',
-    body: 'Plan what to bring to each show, sell at the booth from the same stock, and reconcile when you get home — not "just another order type."',
+    icon: 'droplet',
+    title: 'It knows what to dye next',
+    body: 'Your dye list adds up what stores have ordered, takes off what is on the shelf, and tells you how many skeins of each colorway to dye on each base.',
   },
 ]
 
 const steps = [
   {
     title: 'Import your catalog',
-    body: 'Bring colorways, bases, and inventory across from Shopify or Square. Starting from scratch instead? Add them by hand — most dyers finish everything in 4 to 6 hours.',
+    body: 'Bring colorways, bases, photos, and inventory over from Shopify. Not on Shopify? Add bases and colorways in batches — plan on 4 to 6 hours for everything.',
     timing: '1–2 hours importing',
   },
   {
     title: 'Make it yours',
-    body: 'Add your logo, pick a mood and palette, and answer a few questions — Fibermade writes your shipping and return policies from a vetted template.',
+    body: 'Add your logo, pick your colors and heading font, and answer a few questions — Fibermade writes your shipping and return policies from a vetted template.',
     timing: '~30 minutes',
   },
   {
@@ -50,8 +50,8 @@ const steps = [
 
 const posPoints = [
   "Square's free plan is all you need — no extra software cost",
-  'Free magstripe reader, or the $59 tap-and-chip reader most dyers use',
-  'Post-show reconciliation without a second spreadsheet',
+  'Your first magstripe reader is free from Square, and the tap-and-chip reader is $59',
+  'Every booth sale comes back as an order, matched to the show on your calendar',
 ]
 
 const origins = [
@@ -129,9 +129,9 @@ const origins = [
     <div class="bg-stone-200 py-20 lg:py-28">
       <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <div class="max-w-2xl">
-          <SectionHeader eyebrow="Why Fibermade" title="Four things nothing else does">
+          <SectionHeader eyebrow="Why Fibermade" title="Built around how you work">
             Other tools let you sell online. Fibermade understands the rest of the job —
-            dye sessions, limited runs, the store that always orders in September, the
+            dye days, limited runs, the store that always orders in September, the
             festival next month.
           </SectionHeader>
         </div>
@@ -194,9 +194,9 @@ const origins = [
               eyebrow="Sell in person"
               title="The booth runs on the same stock"
             >
-              Fibermade's point of sale runs on Square, so the skein you sell at a festival
-              comes out of the same inventory as your shop and your wholesale commitments.
-              It recognizes store owners buying wholesale at your booth, too.
+              Sell at your booth with the free Square Point of Sale app. Fibermade sends it
+              your yarn, kits, and merch with prices, photos, and stock. When you sell a
+              skein at a festival, it comes off the same count your shop uses.
             </SectionHeader>
             <ul class="mt-7 flex list-none flex-col gap-3 p-0 text-base/[1.7] text-stone-700">
               <li v-for="point in posPoints" :key="point" class="flex gap-3">

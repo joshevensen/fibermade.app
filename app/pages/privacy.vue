@@ -181,8 +181,9 @@ useSeoMeta({
             active.
           </li>
           <li>
-            <strong>Cancelled accounts</strong> — we retain your data so you can resubscribe
-            and pick up where you left off. If you want your data deleted, just ask.
+            <strong>Cancelled accounts</strong> — we keep your data for 90 days after your
+            subscription ends, so you can resubscribe and pick up where you left off. Then we
+            delete it. If you want it deleted sooner, just ask.
           </li>
           <li>
             <strong>Deleted accounts</strong> — when you request account deletion, we remove
