@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Header announcement bar and the `NUXT_PUBLIC_LAUNCH_MONTH` setting; the site no longer states a launch date anywhere
 
 ### Changed
+- Home, Features and FAQs now say that accepting a wholesale order holds those skeins for the store
 - Copy on every page now matches what Fibermade does today. It adds the dye list, dyed-to-order bases, sweater discounts, shipping labels, shop filters and booth sales through the Square Point of Sale app, and removes claims the product doesn't support (catalog import from Square, store moods, show packing plans, wholesale stock reservation, data export)
 - Terms and Privacy Policy now say a lapsed account is read-only for 90 days and then deleted
 - Square Terminal price corrected to $299

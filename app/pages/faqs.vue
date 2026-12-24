@@ -72,7 +72,7 @@ const running = [
   {
     question: 'How does inventory work across channels?',
     answer:
-      'There is one count per skein. Website and booth sales come off it when they happen, and wholesale orders come off when you fulfill them. Until then, your inventory page shows how many skeins are committed to stores.',
+      'There is one count per skein. Website and booth sales come off it when they happen. When you accept a wholesale order, those skeins are held for the store, so your website stops selling them and Square leaves them out of its count. They come off your shelf count when you fulfill the order, and cancelling it frees them again.',
   },
   {
     question: 'How do I sell at shows?',

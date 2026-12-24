@@ -70,7 +70,7 @@ const rest = [
   {
     icon: 'layout-grid',
     title: 'Real inventory',
-    body: 'One count per skein, shared by your shop, your wholesale orders, and the booth. What is committed to stores shows right beside it.',
+    body: 'One count per skein, shared by your shop, your wholesale orders, and the booth. Accept a wholesale order and those skeins are held for that store.',
   },
   {
     icon: 'list-check',
