@@ -11,22 +11,22 @@ const switching = [
   {
     question: 'Is Fibermade a full commerce platform?',
     answer:
-      'Yes. Your storefront, catalog, inventory, retail checkout, wholesale ordering, subscriptions, gift cards, and in-person sales all run in Fibermade. There is no second ecommerce platform underneath it.',
+      'Yes. Your storefront, catalog, inventory, retail checkout, wholesale ordering, subscriptions, and gift cards all run in Fibermade. There is no second ecommerce platform underneath it. Square takes the payments, and you ring up booth sales in its app.',
   },
   {
     question: 'How do I move my catalog over?',
     answer:
-      'Import it. Fibermade pulls your catalog and inventory from Shopify or Square, then you sort products into colorways and bases. You are not retyping 300 colorways.',
+      'If you are on Shopify, import it. You upload your Shopify export files, match your products to bases, and Fibermade brings over colorways, photos, and stock. You are not retyping 300 colorways. Coming from somewhere else, you add bases and colorways in batches of up to 100.',
   },
   {
     question: 'How long until my shop is live?',
     answer:
-      'Hours, not weeks. Importing from Shopify or Square usually takes one to two hours end to end. Entering everything by hand is the slow path — plan on four to six hours total.',
+      'Hours, not weeks. Importing from Shopify usually takes one to two hours end to end. Entering everything by hand is the slow path — plan on four to six hours total.',
   },
   {
     question: 'Do I need a developer or a theme?',
     answer:
-      'No. The website is managed. You choose a mood and palette, add your logo, and the shop is built and hosted for you — no theme editing, no plugins, no maintenance.',
+      'No. The website is managed. You choose your colors and heading font, add your logo, and the shop is built and hosted for you — no theme editing, no plugins, no maintenance.',
   },
   {
     question: 'What address does my shop get?',
@@ -36,7 +36,7 @@ const switching = [
   {
     question: 'Do I have to write my own policies?',
     answer:
-      'No. You answer structured questions about processing time, returns, and your legal business name, and Fibermade composes the policy text from a vetted template so you are not drafting legal language yourself.',
+      'No. You answer questions about processing time, returns, and your legal business name, and Fibermade writes the policy from a vetted template so you are not drafting legal language yourself.',
   },
 ]
 
@@ -49,7 +49,7 @@ const payments = [
   {
     question: 'Do I need a card reader?',
     answer:
-      "Only if you sell in person. Square's magstripe reader is free, most dyers use the $59 tap-and-chip reader, and the $399 terminal works on its own without a phone. All one-time purchases.",
+      "Only if you sell in person. Your first Square magstripe reader is free, the tap-and-chip reader is $59, and the $299 terminal works on its own without a phone. All one-time purchases, from Square.",
   },
   {
     question: 'What does Square charge?',
@@ -59,7 +59,7 @@ const payments = [
   {
     question: 'Are there any other fees?',
     answer:
-      "Not from Fibermade. The only other costs are Square's processing fees on card payments and the postage on shipping labels you buy for your orders.",
+      "Not from Fibermade. The only other costs are Square's processing fees on card payments and the shipping labels you buy. A label costs the postage plus the card processing fee on that charge.",
   },
   {
     question: 'Does Fibermade handle wholesale payments?',
@@ -72,7 +72,17 @@ const running = [
   {
     question: 'How does inventory work across channels?',
     answer:
-      'Retail orders, accepted wholesale orders, and show sales all draw from the same stock per skein, with what exists kept separate from what is available. Nothing gets sold twice.',
+      'There is one count per skein. Website and booth sales come off it when they happen, and wholesale orders come off when you fulfill them. Until then, your inventory page shows how many skeins are committed to stores.',
+  },
+  {
+    question: 'How do I sell at shows?',
+    answer:
+      'With the free Square Point of Sale app on your phone or tablet. Fibermade sends it your yarn, kits, and merch, and each sale comes back as an order, matched to the show on your calendar, with the stock already taken off.',
+  },
+  {
+    question: 'Can I sell yarn I have not dyed yet?',
+    answer:
+      'Yes. Mark a base as dyed to order and set your lead time. Your shop keeps selling it at zero stock, and what you owe shows up on your dye list.',
   },
   {
     question: 'Does it work for small batches and limited runs?',
@@ -82,22 +92,27 @@ const running = [
   {
     question: 'How do stores place wholesale orders?',
     answer:
-      'You invite them. They browse your catalog, see their own pricing and terms, build an order over as many sittings as they need, and submit it to you directly.',
+      'You invite them. They browse your catalog, see their own pricing and terms, build an order over as many sittings as they need, and send it to you directly.',
+  },
+  {
+    question: 'Can I ship outside the United States?',
+    answer:
+      'Not from your website yet. Website checkout and subscriptions only take US shipping addresses right now.',
   },
   {
     question: 'What if wholesale is not my main business?',
     answer:
-      'Then leave it off. Wholesale is there when you want it, and the rest of the platform — shop, catalog, inventory, shows — does not depend on it.',
+      'Then skip it. Wholesale is there when you want it, and the rest of the platform — shop, catalog, inventory, shows — does not depend on it.',
   },
   {
     question: 'Can I run a yarn subscription?',
     answer:
-      'Yes. Subscribers sign up on your site with a card on file, you curate the contents of each cycle, and failed charges follow a clear dunning flow instead of quietly disappearing.',
+      'Yes. Subscribers sign up on your site with a card on file, you pick what goes in each box, and a declined card is tried again twice while your subscriber gets an email to update it.',
   },
   {
     question: 'Will this replace my spreadsheets?',
     answer:
-      'That is the goal for catalog, inventory, show planning, store relationships, and ordering. Some businesses keep a specialized planning sheet, but the repetitive operational tracking should live here.',
+      'Most of them. Catalog, inventory, store terms, orders, and your dye list all live here. Fibermade does not plan what to pack for a show, so keep that sheet if you have one.',
   },
 ]
 </script>
@@ -167,7 +182,7 @@ const running = [
     </FaqSection>
 
     <CtaBand
-      title="One system for the everything you do"
+      title="One system for everything you do"
       body="$49/month for the whole platform — catalog, storefront, inventory, wholesale, shows, and in-person sales. No tiers, no per-sale fees."
       :label="ctaLabel"
       :note="comingSoon ? ctaNoteShort : undefined"

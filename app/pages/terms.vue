@@ -65,7 +65,7 @@ useSeoMeta({
           New accounts get the full product free for 30 days. A payment card is required to
           start the trial, and your first $49 charge happens automatically when it ends. Cancel
           anytime before then and you won't be charged. If the trial ends without an active
-          subscription, your account becomes read-only — you can still log in and export your
+          subscription, your account becomes read-only — you can still log in and see your
           data. We want you to have enough time to actually use the wholesale features before
           deciding.
         </p>
@@ -80,12 +80,13 @@ useSeoMeta({
             period.
           </li>
           <li>
-            After your subscription ends, your account becomes read-only. You can still log
-            in and export your data, but you can't create new orders or make changes.
+            After your subscription ends, your account becomes read-only for 90 days. You can
+            still log in and see your data, but you can't create new orders or make changes.
+            Visitors can browse your shop but can't buy from it.
           </li>
           <li>
-            We don't delete your data immediately after cancellation. If you resubscribe,
-            your data will still be there.
+            If you resubscribe within those 90 days, your data will still be there. After 90
+            days, your account and its data are permanently deleted.
           </li>
         </ul>
       </section>

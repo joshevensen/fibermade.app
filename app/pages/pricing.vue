@@ -13,9 +13,11 @@ const included = [
   'Colorways, bases, patterns, kits, and merch',
   'Inventory across retail, wholesale, and shows',
   'Wholesale catalog, terms, and ordering',
-  'Point of sale for shows and markets',
-  'Subscriptions and gift cards',
-  'Catalog import from Shopify or Square',
+  'Booth sales through the Square Point of Sale app',
+  'Yarn clubs and gift cards',
+  'Dye list and dyed-to-order bases',
+  'Discounts and shipping labels',
+  'Catalog import from Shopify',
 ]
 
 const otherCosts = [
@@ -28,14 +30,14 @@ const otherCosts = [
   {
     icon: 'truck-delivery',
     title: 'Postage on what you ship',
-    body: 'Buy shipping labels right inside Fibermade. You pay the postage on each label you buy, and Fibermade adds nothing on top.',
+    body: 'Buy shipping labels right inside Fibermade. You pay the postage plus the card processing fee on that charge. Fibermade takes no markup.',
     price: 'Per label',
   },
   {
     icon: 'device-mobile',
     title: 'A card reader, if you do shows',
-    body: "Square's magstripe reader is free. Most dyers buy the $59 tap-and-chip reader; the $399 standalone terminal works without a phone. One-time, not a subscription.",
-    price: '$0 · $59 · $399 one-time',
+    body: "Your first Square magstripe reader is free. The tap-and-chip reader is $59, and the $299 terminal works without a phone. You buy them once, from Square.",
+    price: '$0 · $59 · $299 one-time',
   },
   {
     icon: 'world',
@@ -59,7 +61,7 @@ const billingFaqs = [
   {
     question: 'What happens to my data if I leave?',
     answer:
-      'Your account becomes read-only rather than disappearing. You can still log in and export your catalog, inventory, and order history, and if you come back later it is all still there.',
+      'Your account becomes read-only for 90 days. You can still log in and see everything, and people can browse your shop but not buy. Come back in that time and it is all still there. After 90 days we delete it, and we email you reminders before that happens.',
   },
   {
     question: 'Do you take a cut of my sales?',
@@ -69,7 +71,7 @@ const billingFaqs = [
   {
     question: 'Are there any other fees?',
     answer:
-      "Not from Fibermade. The only other costs are Square's processing fees on card payments and the postage on shipping labels you buy for your orders.",
+      "Not from Fibermade. The only other costs are Square's processing fees on card payments and the shipping labels you buy. A label costs the postage plus the card processing fee on that charge.",
   },
   {
     question: 'Does Fibermade handle wholesale payments?',
