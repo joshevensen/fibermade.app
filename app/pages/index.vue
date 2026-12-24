@@ -16,7 +16,7 @@ const differentiators = [
   {
     icon: 'package',
     title: 'One inventory, three channels',
-    body: 'Your shop, your wholesale orders, and the booth all draw from the same count. Skeins promised to a store show right beside what is on the shelf, so you know what is spoken for.',
+    body: 'Your shop, your wholesale orders, and the booth all draw from the same count. Accept a wholesale order and your shop stops selling the skeins you promised to that store.',
   },
   {
     icon: 'heart-handshake',
