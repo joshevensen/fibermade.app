@@ -1,18 +1,22 @@
 <script setup lang="ts">
 withDefaults(
   defineProps<{
-    href?: string
     /** `primary` on light surfaces, `light` on the terracotta bands. */
     variant?: 'primary' | 'light'
     /** Fills its container instead of hugging the label. */
     block?: boolean
-    /** Opens the waitlist modal instead of linking to `href`. */
+    /** Opens the waitlist modal instead of linking to the app's signup page. */
     waitlist?: boolean
   }>(),
-  { href: '#register', variant: 'primary', block: false, waitlist: false },
+  { variant: 'primary', block: false, waitlist: false },
 )
 
 const { open } = useWaitlistModal()
+
+// Falls back to the production app, so a missing NUXT_PUBLIC_APP_URL never
+// leaves the live site's main button going nowhere.
+const appUrl = useRuntimeConfig().public.appUrl || 'https://my.fibermade.app'
+const registerUrl = `${appUrl}/register`
 
 const base =
   'inline-flex h-14 items-center justify-center rounded-lg px-8 text-[17px] font-semibold whitespace-nowrap'
@@ -32,7 +36,7 @@ const variants = {
   >
     <slot />
   </button>
-  <a v-else :href="href" :class="[base, variants[variant], block && 'flex w-full px-6']">
+  <a v-else :href="registerUrl" :class="[base, variants[variant], block && 'flex w-full px-6']">
     <slot />
   </a>
 </template>

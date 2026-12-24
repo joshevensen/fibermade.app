@@ -45,9 +45,9 @@ The copy for both states lives in one place: `app/composables/useLaunch.ts`.
 Every page's primary CTAs swap copy together — while `comingSoon` is true, all
 of them read "Join the launch list" and open the launch-list signup modal
 instead of linking anywhere; turn the flag off and they all revert to today's
-live wording, "Start your Fibermade shop" — still linking to the placeholder
-`#register` anchor (a pre-existing gap unrelated to this feature; see `.env.example`
-above for how `NUXT_PUBLIC_APP_URL` wires the header's own Log in/Sign up links).
+live wording, "Start your Fibermade shop", linking to
+`{NUXT_PUBLIC_APP_URL}/register`. If that variable is unset, they link to signup on
+the production app, `https://my.fibermade.app`.
 
 ## Header Log in / Sign up links
 
